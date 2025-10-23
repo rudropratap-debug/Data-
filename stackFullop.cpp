@@ -66,6 +66,7 @@ void isEmpty(){
 }
 
 void display(int st[]){
+    
     for(int i = top; i >= 0;i--){
         cout<<st[i]<<endl;
     }

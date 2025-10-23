@@ -30,18 +30,16 @@ void push(int que[],int size){
 
 
 void pop(){
-    if(front == 1 && rear == 1){
-        front--;
-        rear--;
+    if(front == -1 && rear == -1){
+        cout << "Queue Underflow" << endl;
     }
-
+    else if(front == rear){
+        cout << "Popped element: (last element removed)" << endl;
+        front = rear = -1;
+    }
     else{
-        if(rear < 0){
-            cout<<"Queue Underflow"<<endl;
-        }
-        else{
-            rear--;
-        }
+        cout << "Popped element at position " << front << endl;
+        front++;
     }
 }
 
