@@ -14,9 +14,9 @@ int sum (int num){
 
 int main(){
     int num;
-    cout<<"Enter a number : ";
+    cout<<"Enter a number: ";
     cin>>num;
 
-    cout<<"Sum from number 1 to "<<num<<"is: "<<sum(num);
+    cout<<"Sum from number 1 to "<<num<<" is: "<<sum(num)<<endl;
     return 0;
 }
